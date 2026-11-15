@@ -1,0 +1,54 @@
+{
+  "name": "crystal-auth",
+  "version": "1.0.1",
+  "description": "Crystal Auth is a secure, developer-friendly authentication service for Node.js and TypeScript.",
+  "keywords": [
+    "Authentication",
+    "Auth",
+    "Crystal Auth",
+    "auth",
+    "authentication",
+    "jwt"
+  ],
+  "license": "ISC",
+  "author": "jayjogane",
+  "type": "commonjs",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "files": [
+    "dist",
+    "README.md"
+  ],
+  "scripts": {
+    "start": "node dist/server.js",
+    "dev": "ts-node src/server.ts",
+    "sqlite-server": "ts-node examples/sqlite-server.ts",
+    "website": "ts-node examples/website-server.ts",
+    "build": "tsc",
+    "prepare": "npm run build"
+  },
+  "dependencies": {
+    "bcrypt": "^6.0.0",
+    "dotenv": "^16.6.1",
+    "express": "^5.2.1",
+    "ioredis": "^5.11.1",
+    "jsonwebtoken": "^9.0.3",
+    "mongoose": "^9.2.1",
+    "nodemailer": "^6.10.1",
+    "qrcode": "^1.5.4",
+    "sqlite": "^5.1.1",
+    "sqlite3": "^6.0.1",
+    "zod": "^4.3.6"
+  },
+  "devDependencies": {
+    "@types/bcrypt": "^5.0.2",
+    "@types/express": "^5.0.6",
+    "@types/jsonwebtoken": "^9.0.10",
+    "@types/node": "^25.2.3",
+    "@types/nodemailer": "^6.4.22",
+    "@types/qrcode": "^1.5.6",
+    "nodemon": "^3.1.11",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.9.3"
+  }
+}
